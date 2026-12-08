@@ -1,11 +1,11 @@
 {
-  "version": "0.1.20",
-  "notes": "Oshod Suchi version 0.1.20 release updates.",
-  "pub_date": "2026-12-03T18:44:36Z",
+  "version": "0.1.21",
+  "notes": "Oshod Suchi version 0.1.21 release updates.",
+  "pub_date": "2026-12-08T19:27:56Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScW5XZXpRK2VXaU0yOHJxY3A3bGpRNFNINUdYb0NuRU5OYTNCYnIzQW0zV0NzSy9qcW9pRU9rTEh3NmFLdzh1akJFUU5ZTUVMTUdabm9wb0ltc1p6OU1BVmdneXpETEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzIzNDY2CWZpbGU6b3Nob2Qtc3VjaGlfMC4xLjIwX3g2NC1zZXR1cC5leGUKRmRUQ001LytyREFNVktldG4vSTNXQ3IzSlY3WXN0d0Rsd1pwemFCOEVGREVBUWdCcExhTUp3dkU2SmRnKzMxN0dVa0JnaWNLNGd3REJSYllPOXg2Qnc9PQo=",
-      "url": "https://github.com/Sushil-890/oshod-suchi-releases/releases/download/v0.1.20/oshod-suchi_0.1.20_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScW5XZXpRK2VXaURrOWRHS2ZFeE5KS3QxejZsNTRQcFZWcVQwOTFibkpzMUo3U0Y4Y0U3ZWc5c1FkUWR2YnAzQmR1NHlPYnpSRFd2dFNyNjF5RFNnSFUwOWJ0RjJtbFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU4MDY3CWZpbGU6b3Nob2Qtc3VjaGlfMC4xLjIxX3g2NC1zZXR1cC5leGUKOXRlZXNVekNCVVlhNDc3YjBxZTMzSVBiU29xSTBrZ09NcG1tbTQwS1pSOWl5VXVUcldGUkxYWHNMUThtdGExVHNkOVZ0bGFNRjVWcFJJajVLaUZNQUE9PQo=",
+      "url": "https://github.com/Sushil-890/oshod-suchi-releases/releases/download/v0.1.21/oshod-suchi_0.1.21_x64-setup.exe"
     }
   }
 }
